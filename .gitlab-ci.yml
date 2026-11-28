@@ -9,7 +9,7 @@ typescript:
   stage: compile
   script:
     - npm ci
-    - npx tsc --build --force --verbose
+    - npx tsc --build --force --verbose --sourceMap false
   artifacts:
     paths:
       - "**/*.js"
