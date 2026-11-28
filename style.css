@@ -273,6 +273,17 @@ text {
     visibility: hidden;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  #padlock #shackle {
+    transition: none;
+  }
+
+  #points.move-points-to-score {
+    animation: none;
+  }
+}
+
 /* the 404 page: light text in a column on the dark page */
 body.not-found {
   color: var(--almost-white);
