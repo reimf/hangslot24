@@ -40,7 +40,7 @@
 
 body {
   background: var(--page-background);
-  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -56,7 +56,7 @@ body {
 }
 
 #canvas {
-  max-height: 100vh;
+  max-height: 100dvh;
   width: 100vw;
 }
 
@@ -72,7 +72,7 @@ text {
   fill: none;
   stroke: var(--padlock-shackle);
   stroke-linecap: round;
-  stroke-width: calc(60 * min(100vw / 710, 100vh / 520));
+  stroke-width: calc(60 * min(100vw / 710, 100dvh / 520));
   /* 60 SVG units expressed in screen pixels to compensate for non-scaling-stroke removing viewBox scaling */
   vector-effect: non-scaling-stroke;
 }
