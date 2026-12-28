@@ -29,6 +29,8 @@
   --selected-button-text: var(--almost-white);
 
   --calculation-text: var(--light-blue);
+
+  --footer-text: var(--light-gray);
 }
 
 * {
@@ -58,6 +60,17 @@ body {
 #canvas {
   max-height: 100dvh;
   width: 100vw;
+}
+
+footer {
+  bottom: 0.75rem;
+  font-size: 0.75rem;
+  position: fixed;
+  right: 0.75rem;
+
+  a {
+    color: var(--footer-text);
+  }
 }
 
 text {
