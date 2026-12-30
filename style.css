@@ -30,6 +30,7 @@
 
   --calculation-text: var(--light-blue);
 
+  --header-text: var(--light-gray);
   --footer-text: var(--light-gray);
 }
 
@@ -48,13 +49,13 @@ body {
   justify-content: center;
 }
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
+header h1 {
+  color: var(--header-text);
+  font-size: 0.875rem;
+  font-weight: normal;
+  left: 0.75rem;
+  position: fixed;
+  top: 0.75rem;
 }
 
 #canvas {
