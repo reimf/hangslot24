@@ -70,6 +70,7 @@ footer {
 
   a {
     color: var(--footer-text);
+    text-decoration: none;
   }
 }
 
