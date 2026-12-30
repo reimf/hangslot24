@@ -33,10 +33,10 @@ The difficulty level is displayed on the shackle as a star rating (top line) and
 | Medium | ★★☆   | Orange |
 | Hard   | ★★★   | Red    |
 
-### Score and points
+### Score and bonus
 
 A score box is shown in the top-right corner of the canvas. It displays the player's cumulative score.
-The points text is displayed inside the shackle arch. At the start of each puzzle it shows `+100`.
+The bonus text is displayed inside the shackle arch. At the start of each puzzle it shows `+100`.
 
 ## Gameplay
 
@@ -81,8 +81,8 @@ If the final number is 24, the win animation plays:
 
 1. The shackle smoothly slides up such that the right leg of the shackle is above the lock body.
 2. After 1 sec the shackle mirrors horizontally so the right leg is now the free side; the level indicator fades out.
-3. After 0.5 sec the points text animates from the arch to the score box.
-4. After 1 sec the cumulative score is incremented by the current points value and updated in the score box; the points text is hidden.
+3. After 0.5 sec the bonus text animates from the arch to the score box.
+4. After 1 sec the cumulative score is incremented by the current bonus value and updated in the score box; the bonus text is hidden.
 5. After 0.5 sec the shackle mirrors back to its original orientation.
 6. After 1 sec the shackle smoothly slides back down.
 7. After 1 sec a new puzzle starts.
@@ -110,7 +110,7 @@ It is disabled when:
 - The previous hint attempt found no valid continuation (i.e. no move leads to any remaining solution path).
 
 When pressed:
-1. The current points value is reduced by 50 (minimum 0).
+1. The current bonus value is reduced by 50 (minimum 0).
 2. All moves that are valid and still lead to a solution path are found.
 3. If none exist, the hint button is disabled for the rest of the puzzle; nothing else changes.
 4. If at least one exists, a random hint is chosen, applied as a normal move, and its result button is pre-selected.

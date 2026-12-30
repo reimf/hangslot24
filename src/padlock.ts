@@ -12,7 +12,7 @@ export class Padlock {
   private readonly calculationTexts = Array.from(document.querySelectorAll<SVGElement>('.calculation'))
   private readonly goal = document.querySelector('#goal')!
   private readonly scoreText = document.querySelector<SVGTextElement>('#score')!
-  private readonly pointsText = document.querySelector<SVGTextElement>('#points')!
+  private readonly bonusText = document.querySelector<SVGTextElement>('#bonus')!
   private readonly malusText = document.querySelector<SVGTextElement>('#malus')!
   private readonly padlockId = crypto.randomUUID()
   private readonly selector = new Selector()
@@ -84,7 +84,7 @@ export class Padlock {
     this.stopTimerInterval()
     this.timerTimeoutId = setTimeout(() => {
       this.timerTimeoutId = undefined
-      this.timerIntervalId = setInterval(() => this.decreasePoints(), 20000)
+      this.timerIntervalId = setInterval(() => this.decreaseBonus(), 20000)
     }, 30000)
   }
 
@@ -108,7 +108,7 @@ export class Padlock {
     this.updateGoal()
     this.updateLevel()
     this.updateScore()
-    this.updatePoints()
+    this.updateBonus()
     if (this.state.isFinished())
       this.stopTimerInterval()
     if (this.state.isSolved())
@@ -164,14 +164,14 @@ export class Padlock {
     this.scoreText.textContent = `€${this.state.getScore()}`
   }
 
-  private updatePoints(): void {
-    this.pointsText.textContent = `+€${this.state.getPoints()}`
-    this.malusText.textContent = `−€${this.state.getMalusPoints()}`
+  private updateBonus(): void {
+    this.bonusText.textContent = `+€${this.state.getBonus()}`
+    this.malusText.textContent = `−€${this.state.getMalus()}`
   }
 
-  private decreasePoints(): void {
-    this.state.decreasePoints()
-    this.updatePoints()
+  private decreaseBonus(): void {
+    this.state.decreaseBonus()
+    this.updateBonus()
   }
 
   private async startAnimation(): Promise<void> {
@@ -180,11 +180,11 @@ export class Padlock {
     await this.sleep(1000)
     this.shackle.classList.add('mirror-shackle-left')
     await this.sleep(500)
-    this.pointsText.classList.add('move-points-to-score')
+    this.bonusText.classList.add('move-bonus-to-score')
     await this.sleep(1000)
     this.state.incrementScore()
     this.updateScore()
-    this.pointsText.classList.add('hide-points')
+    this.bonusText.classList.add('hide-bonus')
     await this.sleep(500)
     this.shackle.classList.add('mirror-shackle-right')
     await this.sleep(1000)
@@ -193,7 +193,7 @@ export class Padlock {
     this.shackle.classList.remove('move-shackle-up', 'mirror-shackle-left', 'mirror-shackle-right', 'move-shackle-down')
     this.start()
     await this.sleep(500)
-    this.pointsText.classList.remove('move-points-to-score', 'hide-points')
+    this.bonusText.classList.remove('move-bonus-to-score', 'hide-bonus')
   }
 
   private sleep(milliseconds: number): Promise<void> {

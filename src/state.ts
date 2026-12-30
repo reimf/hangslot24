@@ -14,7 +14,7 @@ export class State {
   private numberOfHintsUsed = 0
   private hasHintFailed = false
   private score = 0
-  private points = 100
+  private bonus = 100
 
   constructor(padlockId: ReturnType<typeof crypto.randomUUID>) {
     this.padlockId = padlockId
@@ -33,16 +33,16 @@ export class State {
     this.moveHistory = []
     this.numberOfHintsUsed = 0
     this.hasHintFailed = false
-    this.points = 100
+    this.bonus = 100
   }
 
-  public getMalusPoints(): number {
+  public getMalus(): number {
     const factor = this.numberOfHintsUsed === 0 ? 0.5 : 1
-    return Math.floor(this.points * factor)
+    return Math.floor(this.bonus * factor)
   }
 
-  public decreasePoints(): void {
-    this.points = Math.max(0, this.points - 10)
+  public decreaseBonus(): void {
+    this.bonus = Math.max(0, this.bonus - 10)
   }
 
   public getDifficulty(): number {
@@ -77,8 +77,8 @@ export class State {
     return this.isFinished() || this.hasHintFailed
   }
 
-  public getPoints(): number {
-    return this.points
+  public getBonus(): number {
+    return this.bonus
   }
 
   public getScore(): number {
@@ -86,7 +86,7 @@ export class State {
   }
 
   public incrementScore(): void {
-    this.score += this.points
+    this.score += this.bonus
   }
 
   public undoMove(): void {
@@ -96,7 +96,7 @@ export class State {
   }
 
   public applyHint(): Move | undefined {
-    this.points = Math.max(0, this.points - this.getMalusPoints())
+    this.bonus = Math.max(0, this.bonus - this.getMalus())
     this.numberOfHintsUsed++
     const hints: Move[] = []
     for (let firstNumberIndex = 0; firstNumberIndex < this.currentNumbers.length; firstNumberIndex++) {

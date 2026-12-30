@@ -14,7 +14,7 @@
   --padlock-shackle: var(--light-gray);
   --score-background: var(--dark-blue);
   --score-text: var(--light-blue);
-  --points-text: var(--light-blue);
+  --bonus-text: var(--light-blue);
   --malus-text: var(--bright-red);
 
   --level-1: var(--dark-green);
@@ -225,8 +225,8 @@ text {
   font-size: 24px;
 }
 
-#points {
-  fill: var(--points-text);
+#bonus {
+  fill: var(--bonus-text);
   font-size: 24px;
 }
 
@@ -268,7 +268,7 @@ text {
   }
 }
 
-@keyframes points-to-score {
+@keyframes bonus-to-score {
   0% {
     transform: translate(0, 0);
   }
@@ -286,12 +286,12 @@ text {
   }
 }
 
-#points {
-  &.move-points-to-score {
-    animation: points-to-score 1500ms ease-in forwards;
+#bonus {
+  &.move-bonus-to-score {
+    animation: bonus-to-score 1500ms ease-in forwards;
   }
 
-  &.hide-points {
+  &.hide-bonus {
     visibility: hidden;
   }
 }
@@ -301,7 +301,7 @@ text {
     transition: none;
   }
 
-  #points.move-points-to-score {
+  #bonus.move-bonus-to-score {
     animation: none;
   }
 }
