@@ -48,64 +48,66 @@
             </g>
           </g>
           <rect id="body" x="200" y="270" width="310" height="240" rx="20" />
-          <g>
-            <g class="button number-button">
-              <rect x="220" y="290" width="60" height="60" rx="10" />
-              <text x="250" y="320"></text>
+          <g id="buttons">
+            <g id="buttonrow1">
+              <g class="button number-button">
+                <rect x="220" y="290" width="60" height="60" rx="10" />
+                <text x="250" y="320"></text>
+              </g>
+              <g class="button number-button">
+                <rect x="290" y="290" width="60" height="60" rx="10" />
+                <text x="320" y="320"></text>
+              </g>
+              <g class="button number-button">
+                <rect x="360" y="290" width="60" height="60" rx="10" />
+                <text x="390" y="320"></text>
+              </g>
+              <g class="button number-button">
+                <rect x="430" y="290" width="60" height="60" rx="10" />
+                <text x="460" y="320"></text>
+              </g>
             </g>
-            <g class="button number-button">
-              <rect x="290" y="290" width="60" height="60" rx="10" />
-              <text x="320" y="320"></text>
+            <g id="buttonrow2">
+              <g class="button operator-button">
+                <rect x="220" y="360" width="60" height="60" rx="10" />
+                <text x="250" y="390"></text>
+              </g>
+              <g class="button operator-button">
+                <rect x="290" y="360" width="60" height="60" rx="10" />
+                <text x="320" y="390"></text>
+              </g>
+              <g class="button operator-button">
+                <rect x="360" y="360" width="60" height="60" rx="10" />
+                <text x="390" y="390"></text>
+              </g>
+              <g class="button operator-button">
+                <rect x="430" y="360" width="60" height="60" rx="10" />
+                <text x="460" y="390"></text>
+              </g>
             </g>
-            <g class="button number-button">
-              <rect x="360" y="290" width="60" height="60" rx="10" />
-              <text x="390" y="320"></text>
-            </g>
-            <g class="button number-button">
-              <rect x="430" y="290" width="60" height="60" rx="10" />
-              <text x="460" y="320"></text>
-            </g>
-          </g>
-          <g>
-            <g class="button operator-button">
-              <rect x="220" y="360" width="60" height="60" rx="10" />
-              <text x="250" y="390"></text>
-            </g>
-            <g class="button operator-button">
-              <rect x="290" y="360" width="60" height="60" rx="10" />
-              <text x="320" y="390"></text>
-            </g>
-            <g class="button operator-button">
-              <rect x="360" y="360" width="60" height="60" rx="10" />
-              <text x="390" y="390"></text>
-            </g>
-            <g class="button operator-button">
-              <rect x="430" y="360" width="60" height="60" rx="10" />
-              <text x="460" y="390"></text>
-            </g>
-          </g>
-          <g>
-            <g class="button undo-button">
-              <rect x="220" y="430" width="60" height="60" rx="10" />
-              <text x="250" y="460"></text>
-            </g>
-            <g class="button hint-button">
-              <rect x="290" y="430" width="60" height="60" rx="10" />
-              <text x="320" y="460"></text>
-              <text id="malus" x="320" y="480"></text>
-            </g>
-            <g>
-              <text class="calculation" x="360" y="440"></text>
-              <text class="calculation" x="360" y="460"></text>
-              <text class="calculation" x="360" y="480"></text>
-            </g>
-            <g id="goal">
-              <text x="360" y="450">use all numbers</text>
-              <text x="380" y="470">to make 24</text>
+            <g id="buttonrow3">
+              <g class="button undo-button">
+                <rect x="220" y="430" width="60" height="60" rx="10" />
+                <text x="250" y="460"></text>
+              </g>
+              <g class="button hint-button">
+                <rect x="290" y="430" width="60" height="60" rx="10" />
+                <text x="320" y="460"></text>
+                <text id="malus" x="320" y="480"></text>
+              </g>
+              <g id="calculation">
+                <text class="calculation" x="360" y="440"></text>
+                <text class="calculation" x="360" y="460"></text>
+                <text class="calculation" x="360" y="480"></text>
+              </g>
+              <g id="goal">
+                <text x="360" y="450">use all numbers</text>
+                <text x="380" y="470">to make 24</text>
+              </g>
             </g>
           </g>
         </g>
-        <g>
+        <g id="scoreindicator">
           <rect id="scorebox" x="600" y="110" width="100" height="50" rx="15" />
           <text id="score" x="650" y="135">€0</text>
         </g>
