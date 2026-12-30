@@ -198,6 +198,10 @@ text {
     fill: var(--malus-text);
     font-size: 14px;
   }
+
+  &.disabled #malus {
+    fill: var(--disabled-button-text);
+  }
 }
 
 .calculation {
