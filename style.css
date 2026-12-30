@@ -206,7 +206,7 @@ text {
   }
 }
 
-.calculation,
+.calculationrow,
 #goal text {
   fill: var(--calculation-text);
   font-size: 14px;

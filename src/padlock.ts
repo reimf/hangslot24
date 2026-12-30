@@ -9,7 +9,7 @@ export class Padlock {
   private readonly operatorButtons = Array.from(document.querySelectorAll<SVGElement>('.operator-button')).map(el => new Button(el))
   private readonly undoButton = new Button(document.querySelector<SVGElement>('.undo-button')!)
   private readonly hintButton = new Button(document.querySelector<SVGElement>('.hint-button')!)
-  private readonly calculationTexts = Array.from(document.querySelectorAll<SVGElement>('.calculation'))
+  private readonly calculationTexts = Array.from(document.querySelectorAll<SVGElement>('.calculationrow'))
   private readonly goal = document.querySelector('#goal')!
   private readonly scoreText = document.querySelector<SVGTextElement>('#score')!
   private readonly bonusText = document.querySelector<SVGTextElement>('#bonus')!
