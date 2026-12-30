@@ -42,8 +42,7 @@ export class State {
   }
 
   public decreasePoints(): void {
-    if (this.points > 0)
-      this.points--
+    this.points = Math.max(0, this.points - 10)
   }
 
   public getDifficulty(): number {

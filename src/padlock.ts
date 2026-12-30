@@ -84,7 +84,7 @@ export class Padlock {
     this.stopTimerInterval()
     this.timerTimeoutId = setTimeout(() => {
       this.timerTimeoutId = undefined
-      this.timerIntervalId = setInterval(() => this.decreasePoints(), 2000)
+      this.timerIntervalId = setInterval(() => this.decreasePoints(), 20000)
     }, 30000)
   }
 
