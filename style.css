@@ -204,10 +204,15 @@ text {
   }
 }
 
-.calculation {
+.calculation,
+#goal text {
   fill: var(--calculation-text);
   font-size: 14px;
   text-anchor: start;
+}
+
+#goal.hidden {
+  display: none;
 }
 
 #scorebox {

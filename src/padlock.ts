@@ -10,6 +10,7 @@ export class Padlock {
   private readonly undoButton = new Button(document.querySelector<SVGElement>('.undo-button')!)
   private readonly hintButton = new Button(document.querySelector<SVGElement>('.hint-button')!)
   private readonly calculationTexts = Array.from(document.querySelectorAll<SVGElement>('.calculation'))
+  private readonly goal = document.querySelector('#goal')!
   private readonly scoreText = document.querySelector<SVGTextElement>('#score')!
   private readonly pointsText = document.querySelector<SVGTextElement>('#points')!
   private readonly malusText = document.querySelector<SVGTextElement>('#malus')!
@@ -104,6 +105,7 @@ export class Padlock {
     this.updateUndo()
     this.updateHint()
     this.updateCalculations()
+    this.updateGoal()
     this.updateLevel()
     this.updateScore()
     this.updatePoints()
@@ -145,6 +147,10 @@ export class Padlock {
     this.calculationTexts.forEach((text, index) => {
       text.textContent = this.state.getCalculation(index)
     })
+  }
+
+  private updateGoal(): void {
+    this.goal.classList.toggle('hidden', this.state.isStarted())
   }
 
   private updateLevel(): void {

@@ -14,6 +14,7 @@ Only a semicircular arc with short straight sections is visible; the rest is hid
 The first row has 4 buttons with numbers on them (1–9), for example 2, 4, 8 and 8.
 The second row has 4 buttons with operators: +, −, × and ÷.
 The third row has an undo button (↶) on the left, a hint button (💡) next to it, and to their right a column of up to 3 calculation history lines.
+As long as there are no calculations, the goal of the game is shown there instead: `use all numbers to make 24`.
 A clickable button visibly changes label colour to the accent colour when the user hovers over it with the mouse (without flickering).
 
 ### Button states
